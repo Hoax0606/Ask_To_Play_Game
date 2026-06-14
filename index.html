@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>오늘 같이 게임할래?</title>
+  <meta name="description" content="오늘 퇴근하고 나랑 Mad Game Tycoon 2 할래?" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 질문 화면 -->
+  <main id="ask-screen" class="screen">
+    <div class="card">
+      <h1 class="question">
+        오늘 퇴근하고 나랑<br />
+        <span class="game">Mad Game Tycoon 2</span><br />
+        할래?
+      </h1>
+      <div class="buttons">
+        <button id="yes-btn" type="button" class="btn btn-yes">응</button>
+        <button id="no-btn" type="button" class="btn btn-no">아니</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- 축하 화면 (숨김 → 응 누르면 표시) -->
+  <section id="celebrate-screen" class="screen celebrate hidden" aria-hidden="true">
+    <div class="celebrate-inner">
+      <h1 class="celebrate-title">오늘 저녁 같이 하기 확정!</h1>
+
+      <div class="game-card">
+        <div class="game-card-label">오늘의 게임</div>
+        <div class="game-card-title">Mad Game Tycoon 2</div>
+      </div>
+
+      <div class="countdown-wrap">
+        <div class="countdown-label">시작까지</div>
+        <div id="countdown" class="countdown">--:--:--</div>
+        <div id="countdown-sub" class="countdown-sub">조금만 기다려!</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- confetti/하트가 그려질 레이어 -->
+  <div id="fx-layer" class="fx-layer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
